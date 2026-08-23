@@ -1,5 +1,7 @@
 # Razorpay Prysm: Autonomous Agentic Revenue-Recovery Engine & Promise-to-Pay Infrastructure
 
+Deployed Link : [Link to Deployed Website](https://razorpay-prysm-nine.vercel.app/)
+
 > **Razorpay Track 03: AI Revenue Recovery**
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -24,9 +26,7 @@
 1. **Currency Precision (Integer Paise Everywhere)**:
    All monetary fields are represented strictly as 64-bit integer paise (₹1 = 100 paise). Floating-point currency arithmetic is strictly prohibited across all schemas and operations.
 2. **Deterministic Money Guard**:
-   The LLM never calculates totals or discounts. The Python Math Guard verifies items and balance using exact paise equations:
-   $$\text{Expected Total} = \sum (\text{unit\_price\_paise} \times \text{quantity}) - \text{claimed\_discount\_paise}$$
-   $$\text{Outstanding Balance} = \max(0, \text{Expected Total} - \text{verified\_paid\_paise})$$
+   The LLM never calculates totals or discounts. The Python Math Guard verifies items and balance using exact paise equation.
 3. **Action Safety Gate & Stopping Rules**:
    No recovery intervention can execute if the case is `SETTLED`, `DISPUTED` (frozen), `TERMINATED_BY_USER` (opt-out), on `ACTIVE_COOLDOWN`, or has `EXHAUSTED` max attempts ($\ge 3$).
 4. **Idempotency Authority & Concurrency**:
