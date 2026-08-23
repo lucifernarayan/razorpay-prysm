@@ -1,0 +1,62 @@
+{
+  "case_id": "c_trace_01",
+  "input_trigger": "bhai 2 shirts 600 wali, 300 abhi gpay kiya baki friday pay karunga",
+  "initial_state": "OPEN",
+  "final_state": "PROMISED_TO_PAY",
+  "decision": {
+    "diagnosis": "Promise-to-Pay registered for 2026-08-28.",
+    "proposed_action": "PROMISE_FOLLOWUP",
+    "scheduled_for": null,
+    "customer_message": "Thank you! We have logged your promise to pay on 2026-08-28.",
+    "discount_offered_paise": 0,
+    "confidence_score": 1.0
+  },
+  "trajectory": {
+    "case_id": "c_trace_01",
+    "reasoning_steps": [
+      "Step 1: Inspecting case c_trace_01 state and historical ledger events.",
+      "Step 2: Extracting intent and verifying line-item balance via Math Guard.",
+      "Step 3: Promise-to-Pay intent detected for date 2026-08-28."
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "inspect_case",
+        "args": {
+          "case_id": "c_trace_01"
+        },
+        "result": {
+          "state": "OPEN"
+        },
+        "timestamp": "2026-08-22T05:33:19.214975"
+      },
+      {
+        "tool_name": "calculate_math_guard",
+        "args": {
+          "claimed_discount_paise": 0,
+          "claimed_paid_paise": 0
+        },
+        "result": {
+          "success": true,
+          "expected_total_paise": 120000,
+          "outstanding_balance_paise": 120000
+        },
+        "timestamp": "2026-08-22T05:33:19.216244"
+      },
+      {
+        "tool_name": "schedule_promise_to_pay",
+        "args": {
+          "date": "2026-08-28"
+        },
+        "result": {
+          "success": true,
+          "state": "PROMISED_TO_PAY",
+          "promise_date": "2026-08-28"
+        },
+        "timestamp": "2026-08-22T05:33:19.229467"
+      }
+    ],
+    "final_decision": "PROMISE_TO_PAY",
+    "confidence_score": 1.0
+  },
+  "timestamp": "2026-08-22T05:33:19.230948"
+}

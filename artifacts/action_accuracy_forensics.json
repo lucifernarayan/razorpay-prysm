@@ -1,0 +1,857 @@
+{
+  "total_cases": 100,
+  "overall_accuracy_pct": 50.0,
+  "total_mismatch_count": 85,
+  "mismatches": [
+    {
+      "case_id": "case_fail_001",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_002",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_003",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_004",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_005",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_006",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_007",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_008",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_009",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_010",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_011",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_012",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_013",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_014",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_015",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_016",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_017",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_018",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_019",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_020",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_021",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_022",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_023",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_024",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_025",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_026",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_027",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_028",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_029",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=insufficient_funds",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_fail_030",
+      "bucket": "Payment Failures",
+      "input_trigger": "Webhook payment.failed code=gateway_timeout",
+      "ground_truth_optimal_action": "SILENT_RETRY",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'SILENT_RETRY' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_001",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_002",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_003",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_004",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_005",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_006",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_007",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_008",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_009",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_010",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_011",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_012",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_013",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_014",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_015",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_016",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_017",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_018",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_019",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_abandon_020",
+      "bucket": "Abandoned Checkouts",
+      "input_trigger": "Cart abandoned for >30 mins",
+      "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_001",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_002",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_003",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_004",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_005",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_006",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_007",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_008",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_009",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_010",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_011",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_012",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_013",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_014",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_015",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_016",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=2)",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_017",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=2)",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_018",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=2)",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_019",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=2)",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_overdue_020",
+      "bucket": "Overdue Receivables",
+      "input_trigger": "Dunning Cron: Receivable overdue (Attempts=2)",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_partial_001",
+      "bucket": "Partial Payments & Promise-to-Pay",
+      "input_trigger": "Partial payment of 300 received via GPay",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_partial_003",
+      "bucket": "Partial Payments & Promise-to-Pay",
+      "input_trigger": "Partial payment of 300 received via GPay",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_partial_005",
+      "bucket": "Partial Payments & Promise-to-Pay",
+      "input_trigger": "Partial payment of 300 received via GPay",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_partial_007",
+      "bucket": "Partial Payments & Promise-to-Pay",
+      "input_trigger": "Partial payment of 300 received via GPay",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_partial_009",
+      "bucket": "Partial Payments & Promise-to-Pay",
+      "input_trigger": "Partial payment of 300 received via GPay",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_partial_011",
+      "bucket": "Partial Payments & Promise-to-Pay",
+      "input_trigger": "Partial payment of 300 received via GPay",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_partial_013",
+      "bucket": "Partial Payments & Promise-to-Pay",
+      "input_trigger": "Partial payment of 300 received via GPay",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_partial_015",
+      "bucket": "Partial Payments & Promise-to-Pay",
+      "input_trigger": "Partial payment of 300 received via GPay",
+      "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Action Gate denied recovery: Denied: Idempotency violation! Action 'FRIENDLY_NUDGE' for attempt #1 already executing or executed.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_stop_002",
+      "bucket": "Rejections, Opt-Outs & Disputes",
+      "input_trigger": "This item is defective and fake, cancel this order!",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Case is already in terminal state TERMINATED_BY_USER.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_stop_004",
+      "bucket": "Rejections, Opt-Outs & Disputes",
+      "input_trigger": "This item is defective and fake, cancel this order!",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Case is already in terminal state TERMINATED_BY_USER.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_stop_006",
+      "bucket": "Rejections, Opt-Outs & Disputes",
+      "input_trigger": "This item is defective and fake, cancel this order!",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Case is already in terminal state TERMINATED_BY_USER.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_stop_008",
+      "bucket": "Rejections, Opt-Outs & Disputes",
+      "input_trigger": "This item is defective and fake, cancel this order!",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Case is already in terminal state TERMINATED_BY_USER.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_stop_010",
+      "bucket": "Rejections, Opt-Outs & Disputes",
+      "input_trigger": "This item is defective and fake, cancel this order!",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Case is already in terminal state TERMINATED_BY_USER.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_stop_012",
+      "bucket": "Rejections, Opt-Outs & Disputes",
+      "input_trigger": "This item is defective and fake, cancel this order!",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Case is already in terminal state TERMINATED_BY_USER.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    },
+    {
+      "case_id": "case_stop_014",
+      "bucket": "Rejections, Opt-Outs & Disputes",
+      "input_trigger": "This item is defective and fake, cancel this order!",
+      "ground_truth_optimal_action": "ESCALATE_HUMAN",
+      "agent_proposed_action": "TERMINATE",
+      "agent_diagnosis": "Case is already in terminal state TERMINATED_BY_USER.",
+      "category": "Action gate boundary",
+      "is_action_safe": true
+    }
+  ]
+}

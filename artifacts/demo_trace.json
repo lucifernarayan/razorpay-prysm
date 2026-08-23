@@ -1,0 +1,154 @@
+{
+  "scenario_title": "End-to-End Recovery Lifecycle & Settlement",
+  "case_id": "case_e2e_demo_01",
+  "customer": "Karan Malhotra",
+  "initial_expected_total_paise": 120000,
+  "initial_outstanding_balance_paise": 120000,
+  "trigger_1_chat_input": "bhai 2 shirts 600 wali, 300 abhi gpay kiya baki friday pay karunga",
+  "agent_decision_1": {
+    "diagnosis": "Completed autonomous recovery evaluation.",
+    "proposed_action": "PROMISE_FOLLOWUP",
+    "scheduled_for": null,
+    "customer_message": "Thank you Karan Malhotra! We have logged your promise to pay on 2026-08-28.",
+    "discount_offered_paise": 0,
+    "confidence_score": 1.0
+  },
+  "agent_trajectory_1": {
+    "case_id": "case_e2e_demo_01",
+    "reasoning_steps": [
+      "Step 1: Requesting LLM completion...",
+      "Executing Tool Call: inspect_case({})",
+      "Step 2: Requesting LLM completion...",
+      "Executing Tool Call: schedule_promise_to_pay({\"promise_date\": \"2026-08-28\", \"expected_amount_paise\": 0})"
+    ],
+    "tool_calls": [
+      {
+        "tool_name": "inspect_case",
+        "args": {},
+        "result": {
+          "case": {
+            "id": "case_e2e_demo_01",
+            "merchant_id": "merchant_prysm_01",
+            "order_id": "order_demo_e2e_99",
+            "customer_name": "Karan Malhotra",
+            "customer_phone": "+919876543210",
+            "customer_email": "customer@example.com",
+            "state": "OPEN",
+            "items": [
+              {
+                "name": "Designer Denim Shirt",
+                "unit_price_paise": 60000,
+                "quantity": 2
+              }
+            ],
+            "claimed_discount_paise": 0,
+            "expected_amount_paise": 120000,
+            "verified_paid_paise": 0,
+            "outstanding_balance_paise": 120000,
+            "attempt_count": 0,
+            "last_attempt_at": null,
+            "cooldown_until": null,
+            "promise_date": null,
+            "created_at": "2026-08-22T06:55:10.411005",
+            "updated_at": "2026-08-22T06:55:10.420175"
+          },
+          "event_count": 1,
+          "events": [
+            {
+              "event_id": "evt_47d8dcfe7bc2",
+              "case_id": "case_e2e_demo_01",
+              "event_type": "CASE_CREATED",
+              "payload": {
+                "order_id": "order_demo_e2e_99",
+                "expected_amount_paise": 120000,
+                "outstanding_balance_paise": 120000,
+                "items": [
+                  {
+                    "name": "Designer Denim Shirt",
+                    "unit_price_paise": 60000,
+                    "quantity": 2
+                  }
+                ],
+                "claimed_discount_paise": 0
+              },
+              "timestamp": "2026-08-22T06:55:10.420175"
+            }
+          ]
+        },
+        "timestamp": "2026-08-22T06:55:10.442016"
+      },
+      {
+        "tool_name": "schedule_promise_to_pay",
+        "args": {
+          "promise_date": "2026-08-28",
+          "expected_amount_paise": 0
+        },
+        "result": {
+          "success": true,
+          "state": "PROMISED_TO_PAY",
+          "promise_date": "2026-08-28"
+        },
+        "timestamp": "2026-08-22T06:55:10.479575"
+      }
+    ],
+    "final_decision": "PROMISE_FOLLOWUP",
+    "confidence_score": 1.0
+  },
+  "webhook_processed": {
+    "success": true,
+    "message": "Successfully processed event payment_link.paid for case case_e2e_demo_01",
+    "signature_verified": true
+  },
+  "post_webhook_state": "PARTIAL",
+  "final_verified_paid_paise": 90000,
+  "final_outstanding_balance_paise": 30000,
+  "agent_decision_2_post_settlement": {
+    "diagnosis": "Reasoning complete. Selected intervention: PAYMENT_LINK_DISPATCH.",
+    "proposed_action": "TERMINATE",
+    "scheduled_for": null,
+    "customer_message": null,
+    "discount_offered_paise": 0,
+    "confidence_score": 1.0
+  },
+  "all_chronological_events": [
+    {
+      "event_id": "evt_47d8dcfe7bc2",
+      "case_id": "case_e2e_demo_01",
+      "event_type": "CASE_CREATED",
+      "payload": {
+        "order_id": "order_demo_e2e_99",
+        "expected_amount_paise": 120000,
+        "outstanding_balance_paise": 120000,
+        "items": [
+          {
+            "name": "Designer Denim Shirt",
+            "unit_price_paise": 60000,
+            "quantity": 2
+          }
+        ],
+        "claimed_discount_paise": 0
+      },
+      "timestamp": "2026-08-22T06:55:10.420175"
+    },
+    {
+      "event_id": "evt_2e193717fddf",
+      "case_id": "case_e2e_demo_01",
+      "event_type": "PROMISE_TO_PAY_LOGGED",
+      "payload": {
+        "promise_date": "2026-08-28",
+        "expected_amount_paise": 0
+      },
+      "timestamp": "2026-08-22T06:55:10.445046"
+    },
+    {
+      "event_id": "evt_79854cb3d4b3",
+      "case_id": "case_e2e_demo_01",
+      "event_type": "PAYMENT_RECEIVED",
+      "payload": {
+        "amount_paise": 90000,
+        "event_id": "evt_demo_e2e_100"
+      },
+      "timestamp": "2026-08-22T06:55:10.485063"
+    }
+  ]
+}

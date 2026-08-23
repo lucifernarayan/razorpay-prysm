@@ -1,0 +1,30 @@
+{
+  "case_a_network_error": {
+    "churn_risk_score": 0.3,
+    "default_risk_score": 0.1,
+    "recommended_channel_and_tone": "SILENT_RETRY_ONLY",
+    "max_recommended_discount_paise": 10000,
+    "risk_reasons": [
+      "Technical gateway timeout detected (soft network failure)"
+    ]
+  },
+  "case_b_dissatisfied": {
+    "churn_risk_score": 0.7,
+    "default_risk_score": 0.2,
+    "recommended_channel_and_tone": "WHATSAPP_SOFT_HELPFUL",
+    "max_recommended_discount_paise": 10000,
+    "risk_reasons": [
+      "Customer expressed dissatisfaction or intent to cancel"
+    ]
+  },
+  "case_c_repeated_fails": {
+    "churn_risk_score": 0.3,
+    "default_risk_score": 0.7,
+    "recommended_channel_and_tone": "WHATSAPP_URGENT_DIRECT",
+    "max_recommended_discount_paise": 10000,
+    "risk_reasons": [
+      "Multiple recovery attempts failed (2 attempts)",
+      "Payment failure code: insufficient_funds"
+    ]
+  }
+}

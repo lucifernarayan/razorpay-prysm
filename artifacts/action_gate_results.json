@@ -1,0 +1,27 @@
+[
+  {
+    "test": "Rule_1_Settled_Denied",
+    "passed": true,
+    "code": "ERR_STATE_SETTLED"
+  },
+  {
+    "test": "Rule_2_Terminated_Denied",
+    "passed": true,
+    "code": "ERR_USER_TERMINATED"
+  },
+  {
+    "test": "Rule_3_Disputed_Frozen_Denied",
+    "passed": true,
+    "code": "ERR_STATE_DISPUTED"
+  },
+  {
+    "test": "Concurrent_Idempotency_Worker1",
+    "passed": true,
+    "code": "SUCCESS_GATE_APPROVED"
+  },
+  {
+    "test": "Concurrent_Idempotency_Worker2_Blocked",
+    "passed": true,
+    "code": "ERR_IDEMPOTENCY_LOCK_FAILED"
+  }
+]

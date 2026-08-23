@@ -1,0 +1,90 @@
+[
+  {
+    "state_from": "OPEN",
+    "state_to": "PARTIAL",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "error_detail": null
+  },
+  {
+    "state_from": "OPEN",
+    "state_to": "OVERDUE",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "error_detail": null
+  },
+  {
+    "state_from": "OPEN",
+    "state_to": "DISPUTED",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "error_detail": null
+  },
+  {
+    "state_from": "OPEN",
+    "state_to": "SETTLED",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "error_detail": null
+  },
+  {
+    "state_from": "PARTIAL",
+    "state_to": "SETTLED",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "error_detail": null
+  },
+  {
+    "state_from": "DISPUTED",
+    "state_to": "SETTLED",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "error_detail": null
+  },
+  {
+    "state_from": "DISPUTED",
+    "state_to": "OPEN",
+    "expected_valid": true,
+    "actual_valid": true,
+    "passed": true,
+    "error_detail": null
+  },
+  {
+    "state_from": "SETTLED",
+    "state_to": "OPEN",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "error_detail": "Cannot transition case out of hard terminal state 'SETTLED' to 'OPEN'."
+  },
+  {
+    "state_from": "SETTLED",
+    "state_to": "PARTIAL",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "error_detail": "Cannot transition case out of hard terminal state 'SETTLED' to 'PARTIAL'."
+  },
+  {
+    "state_from": "TERMINATED_BY_USER",
+    "state_to": "OPEN",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "error_detail": "Cannot transition case out of hard terminal state 'TERMINATED_BY_USER' to 'OPEN'."
+  },
+  {
+    "state_from": "ESCALATED_MAX_ATTEMPTS",
+    "state_to": "OPEN",
+    "expected_valid": false,
+    "actual_valid": false,
+    "passed": true,
+    "error_detail": "Cannot transition case out of hard terminal state 'ESCALATED_MAX_ATTEMPTS' to 'OPEN'."
+  }
+]

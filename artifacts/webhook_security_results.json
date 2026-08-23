@@ -1,0 +1,18 @@
+[
+  {
+    "test": "Valid_Signature",
+    "passed": true,
+    "detail": "Successfully processed event payment_link.paid for case c_wh_01"
+  },
+  {
+    "test": "Invalid_Signature_Rejection",
+    "true": true,
+    "passed": true,
+    "detail": "Raised WebhookVerificationError as expected"
+  },
+  {
+    "test": "Duplicate_Event_Replay_Blocked",
+    "passed": true,
+    "detail": "Ignored duplicate event evt_test_1001"
+  }
+]

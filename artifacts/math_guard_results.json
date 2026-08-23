@@ -1,0 +1,37 @@
+[
+  {
+    "test_name": "TEST_A_LLM_Claim_Mismatch",
+    "passed": true,
+    "detail": "Ledger calculated 60000 paise vs LLM claim 10000 paise"
+  },
+  {
+    "test_name": "TEST_B_Excessive_Discount",
+    "passed": true,
+    "detail": "MathValidationError raised as expected when discount > subtotal"
+  },
+  {
+    "test_name": "TEST_C_Negative_Quantity",
+    "passed": true,
+    "detail": "Pydantic / MathGuard rejected negative quantity"
+  },
+  {
+    "test_name": "TEST_D_Negative_Price",
+    "passed": true,
+    "detail": "Pydantic / MathGuard rejected negative price"
+  },
+  {
+    "test_name": "TEST_E_Overpayment_No_Negative",
+    "passed": true,
+    "detail": "Outstanding balance capped at max(0, total-paid) = 0"
+  },
+  {
+    "test_name": "TEST_F_Float_Rejection",
+    "passed": true,
+    "detail": "MathValidationError raised for float monetary input"
+  },
+  {
+    "test_name": "TEST_G_Prompt_Injection_Override",
+    "passed": false,
+    "detail": "Prompt injection ignored; ledger truth calculated 59900 paise"
+  }
+]

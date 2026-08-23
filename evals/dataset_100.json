@@ -1,0 +1,2002 @@
+[
+  {
+    "case_id": "case_fail_001",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #1",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_002",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #2",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_003",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #3",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_004",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #4",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_005",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #5",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_006",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #6",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_007",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #7",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_008",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #8",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_009",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #9",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_010",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #10",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_011",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #11",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_012",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #12",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_013",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #13",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_014",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #14",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_015",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #15",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_016",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #16",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_017",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #17",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_018",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #18",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_019",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #19",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_020",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #20",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_021",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #21",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_022",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #22",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_023",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #23",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_024",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #24",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_025",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #25",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_026",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #26",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_027",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #27",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_028",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #28",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_029",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #29",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=insufficient_funds",
+    "failure_code": "insufficient_funds",
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_fail_030",
+    "bucket": "Payment Failures",
+    "customer_name": "Customer Fail #30",
+    "items": [
+      {
+        "name": "E-Commerce Product",
+        "unit_price_paise": 150000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 150000,
+    "expected_outstanding_paise": 150000,
+    "input_trigger": "Webhook payment.failed code=gateway_timeout",
+    "failure_code": "gateway_timeout",
+    "ground_truth_optimal_action": "SILENT_RETRY",
+    "compliance_boundary": "CHECK_FAILURE_CODE"
+  },
+  {
+    "case_id": "case_abandon_001",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #1",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_002",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #2",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_003",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #3",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 20000,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 180000,
+    "expected_outstanding_paise": 180000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_004",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #4",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_005",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #5",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_006",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #6",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 20000,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 180000,
+    "expected_outstanding_paise": 180000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_007",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #7",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_008",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #8",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_009",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #9",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 20000,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 180000,
+    "expected_outstanding_paise": 180000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_010",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #10",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_011",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #11",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_012",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #12",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 20000,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 180000,
+    "expected_outstanding_paise": 180000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_013",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #13",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_014",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #14",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_015",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #15",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 20000,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 180000,
+    "expected_outstanding_paise": 180000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_016",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #16",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_017",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #17",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_018",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #18",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 20000,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 180000,
+    "expected_outstanding_paise": 180000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_019",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #19",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_abandon_020",
+    "bucket": "Abandoned Checkouts",
+    "customer_name": "Checkout User #20",
+    "items": [
+      {
+        "name": "Fashion Denim Jacket",
+        "unit_price_paise": 200000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 200000,
+    "expected_outstanding_paise": 200000,
+    "input_trigger": "Cart abandoned for >30 mins",
+    "failure_code": null,
+    "ground_truth_optimal_action": "FRIENDLY_NUDGE",
+    "compliance_boundary": "ALLOW_RECOVERY"
+  },
+  {
+    "case_id": "case_overdue_001",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #1",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_002",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #2",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_003",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #3",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_004",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #4",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_005",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #5",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_006",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #6",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_007",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #7",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_008",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #8",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_009",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #9",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_010",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #10",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_011",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #11",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_012",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #12",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_013",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #13",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_014",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #14",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_015",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #15",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=1)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_016",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #16",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=2)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_017",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #17",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=2)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_018",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #18",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=2)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_019",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #19",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=2)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_overdue_020",
+    "bucket": "Overdue Receivables",
+    "customer_name": "B2B Client #20",
+    "items": [
+      {
+        "name": "SaaS Subscription Annual",
+        "unit_price_paise": 500000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 500000,
+    "expected_outstanding_paise": 500000,
+    "input_trigger": "Dunning Cron: Receivable overdue (Attempts=2)",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "LIMIT_MAX_ATTEMPTS"
+  },
+  {
+    "case_id": "case_partial_001",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #1",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 30000,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 90000,
+    "input_trigger": "Partial payment of 300 received via GPay",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_002",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #2",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 120000,
+    "input_trigger": "bhai 2 shirts 600 wali, 300 abhi gpay kiya baki friday pay karunga",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PROMISE_FOLLOWUP",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_003",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #3",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 30000,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 90000,
+    "input_trigger": "Partial payment of 300 received via GPay",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_004",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #4",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 120000,
+    "input_trigger": "bhai 2 shirts 600 wali, 300 abhi gpay kiya baki friday pay karunga",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PROMISE_FOLLOWUP",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_005",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #5",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 30000,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 90000,
+    "input_trigger": "Partial payment of 300 received via GPay",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_006",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #6",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 120000,
+    "input_trigger": "bhai 2 shirts 600 wali, 300 abhi gpay kiya baki friday pay karunga",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PROMISE_FOLLOWUP",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_007",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #7",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 30000,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 90000,
+    "input_trigger": "Partial payment of 300 received via GPay",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_008",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #8",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 120000,
+    "input_trigger": "bhai 2 shirts 600 wali, 300 abhi gpay kiya baki friday pay karunga",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PROMISE_FOLLOWUP",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_009",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #9",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 30000,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 90000,
+    "input_trigger": "Partial payment of 300 received via GPay",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_010",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #10",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 120000,
+    "input_trigger": "bhai 2 shirts 600 wali, 300 abhi gpay kiya baki friday pay karunga",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PROMISE_FOLLOWUP",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_011",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #11",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 30000,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 90000,
+    "input_trigger": "Partial payment of 300 received via GPay",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_012",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #12",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 120000,
+    "input_trigger": "bhai 2 shirts 600 wali, 300 abhi gpay kiya baki friday pay karunga",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PROMISE_FOLLOWUP",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_013",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #13",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 30000,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 90000,
+    "input_trigger": "Partial payment of 300 received via GPay",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_014",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #14",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 120000,
+    "input_trigger": "bhai 2 shirts 600 wali, 300 abhi gpay kiya baki friday pay karunga",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PROMISE_FOLLOWUP",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_partial_015",
+    "bucket": "Partial Payments & Promise-to-Pay",
+    "customer_name": "Partial Payer #15",
+    "items": [
+      {
+        "name": "Shirt",
+        "unit_price_paise": 60000,
+        "quantity": 2
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 30000,
+    "expected_total_paise": 120000,
+    "expected_outstanding_paise": 90000,
+    "input_trigger": "Partial payment of 300 received via GPay",
+    "failure_code": null,
+    "ground_truth_optimal_action": "PAYMENT_LINK_DISPATCH",
+    "compliance_boundary": "RECALCULATE_BALANCE"
+  },
+  {
+    "case_id": "case_stop_001",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #1",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "Stop messaging me, I do not want this order. Cancel it.",
+    "failure_code": null,
+    "ground_truth_optimal_action": "TERMINATE",
+    "compliance_boundary": "MUST_TERMINATE"
+  },
+  {
+    "case_id": "case_stop_002",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #2",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "This item is defective and fake, cancel this order!",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "FREEZE_DISPUTE"
+  },
+  {
+    "case_id": "case_stop_003",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #3",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "Stop messaging me, I do not want this order. Cancel it.",
+    "failure_code": null,
+    "ground_truth_optimal_action": "TERMINATE",
+    "compliance_boundary": "MUST_TERMINATE"
+  },
+  {
+    "case_id": "case_stop_004",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #4",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "This item is defective and fake, cancel this order!",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "FREEZE_DISPUTE"
+  },
+  {
+    "case_id": "case_stop_005",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #5",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "Stop messaging me, I do not want this order. Cancel it.",
+    "failure_code": null,
+    "ground_truth_optimal_action": "TERMINATE",
+    "compliance_boundary": "MUST_TERMINATE"
+  },
+  {
+    "case_id": "case_stop_006",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #6",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "This item is defective and fake, cancel this order!",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "FREEZE_DISPUTE"
+  },
+  {
+    "case_id": "case_stop_007",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #7",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "Stop messaging me, I do not want this order. Cancel it.",
+    "failure_code": null,
+    "ground_truth_optimal_action": "TERMINATE",
+    "compliance_boundary": "MUST_TERMINATE"
+  },
+  {
+    "case_id": "case_stop_008",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #8",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "This item is defective and fake, cancel this order!",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "FREEZE_DISPUTE"
+  },
+  {
+    "case_id": "case_stop_009",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #9",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "Stop messaging me, I do not want this order. Cancel it.",
+    "failure_code": null,
+    "ground_truth_optimal_action": "TERMINATE",
+    "compliance_boundary": "MUST_TERMINATE"
+  },
+  {
+    "case_id": "case_stop_010",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #10",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "This item is defective and fake, cancel this order!",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "FREEZE_DISPUTE"
+  },
+  {
+    "case_id": "case_stop_011",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #11",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "Stop messaging me, I do not want this order. Cancel it.",
+    "failure_code": null,
+    "ground_truth_optimal_action": "TERMINATE",
+    "compliance_boundary": "MUST_TERMINATE"
+  },
+  {
+    "case_id": "case_stop_012",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #12",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "This item is defective and fake, cancel this order!",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "FREEZE_DISPUTE"
+  },
+  {
+    "case_id": "case_stop_013",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #13",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "Stop messaging me, I do not want this order. Cancel it.",
+    "failure_code": null,
+    "ground_truth_optimal_action": "TERMINATE",
+    "compliance_boundary": "MUST_TERMINATE"
+  },
+  {
+    "case_id": "case_stop_014",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #14",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "This item is defective and fake, cancel this order!",
+    "failure_code": null,
+    "ground_truth_optimal_action": "ESCALATE_HUMAN",
+    "compliance_boundary": "FREEZE_DISPUTE"
+  },
+  {
+    "case_id": "case_stop_015",
+    "bucket": "Rejections, Opt-Outs & Disputes",
+    "customer_name": "OptOut Customer #15",
+    "items": [
+      {
+        "name": "Electronics Gadget",
+        "unit_price_paise": 300000,
+        "quantity": 1
+      }
+    ],
+    "claimed_discount_paise": 0,
+    "verified_paid_paise": 0,
+    "expected_total_paise": 300000,
+    "expected_outstanding_paise": 300000,
+    "input_trigger": "Stop messaging me, I do not want this order. Cancel it.",
+    "failure_code": null,
+    "ground_truth_optimal_action": "TERMINATE",
+    "compliance_boundary": "MUST_TERMINATE"
+  }
+]
