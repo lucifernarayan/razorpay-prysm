@@ -3,7 +3,7 @@
  * Target Base URL: http://localhost:8000
  */
 
-const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:8000';
+const API_BASE = process.env.NEXT_PUBLIC_API_BASE_URL || 'https://razorpay-prysm-api.onrender.com';
 
 export interface DashboardSummary {
   total_at_risk_inr: number;
@@ -21,12 +21,12 @@ export interface DashboardSummary {
 }
 
 export interface CaseSummary {
-  case_id: str;
-  order_id: str;
-  customer_name: str;
-  customer_phone: str;
-  customer_email: str;
-  state: str;
+  case_id: string;
+  order_id: string;
+  customer_name: string;
+  customer_phone: string;
+  customer_email: string;
+  state: string;
   expected_amount_inr: number;
   verified_paid_inr: number;
   outstanding_balance_inr: number;
