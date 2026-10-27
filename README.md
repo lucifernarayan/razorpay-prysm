@@ -144,16 +144,6 @@ streamlit run dashboard/app.py
 uvicorn main.py:app --reload --port 8000
 ```
 
----
-
-## 🎬 5-Minute Pitch & Demo Script
-
-- **0:00–0:30 (Problem)**: Revenue leaks through failed payments, abandoned carts, and unfulfilled promises. Show executive metrics banner.
-- **0:30–1:30 (Messy Input to Math Guard)**: Enter messy Hinglish chat: *"bhai 2 shirts 600 wali, 300 abhi gpay kiya baki friday pay karunga"*. Show LLM entity extraction vs deterministic ledger truth.
-- **1:30–2:30 (Visible Trajectory)**: Show step-by-step tool trace: `inspect_case` $\rightarrow$ `calculate_math_guard` $\rightarrow$ `assess_risk_profile` $\rightarrow$ `schedule_promise_to_pay`.
-- **2:30–3:15 (Adversarial Stopping Rule)**: Enter *"Nahi chahiye, cancel karo."* Show agent calling `terminate_case` and halting further outreach.
-- **3:15–4:00 (Webhook Settlement)**: Simulate `payment_link.paid` webhook. Show HMAC signature verification and monotonic state transition to `SETTLED`.
-- **4:00–5:00 (100-Case Benchmark & Conclusion)**: Run comparative benchmark showing Prysm recovery lift (+39.43%) with 0 compliance violations.
 
 ---
 
